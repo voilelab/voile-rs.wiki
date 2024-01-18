@@ -4,7 +4,7 @@ Welcome to the voile-rs wiki!
 
 [Voile RoadMap](https://trello.com/b/XDHIzg1L/voile-roadmap)
 
-## Screen Shot
+## Screenshot
 
 ![image](https://github.com/mudream4869/voile-rs/assets/6008539/76ba3880-5819-49e7-9611-1564879554e7)
 
